@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Large files and binaries
+*.exe
+*.dmg
+*.pkg
+*.deb
+*.rpm
+
+# Model files (if any)
+*.pth
+*.onnx
+*.weights
+
+# Specific to this project
+uv.lock
+.claude/
+.kilocode/
+
+# Backup directories
+*_bak/
+*backup/
+
+# Training and experiment outputs
+training/
+experiments/
+results/
+
+# Cache
+.cache/
+.pytest_cache/

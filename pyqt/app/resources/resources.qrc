@@ -1,0 +1,13 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+  <qresource prefix="/resources">
+    <!-- 图标资源 -->
+    <file>icons/app_icon.png</file>
+    <file>icons/submit_icon.png</file>
+    <file>icons/clear_icon.png</file>
+    <file>icons/file_icon.png</file>
+    
+    <!-- 样式表资源 -->
+    <file>styles/main_style.qss</file>
+  </qresource>
+</RCC>
