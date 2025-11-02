@@ -63,21 +63,78 @@ logs/
 *.pth
 *.onnx
 *.weights
+*.pt
+*.h5
+*.pkl
+*.joblib
 
 # Specific to this project
 uv.lock
 .claude/
 .kilocode/
 
-# Backup directories
+# Backup directories (these are very large)
 *_bak/
 *backup/
+uv_bak/
+yolov8_bak/
 
-# Training and experiment outputs
+# Training and experiment outputs (large directories)
 training/
+train/
 experiments/
 results/
+
+# Large model and dataset directories
+yolov12/
+yolov8/
+yolov8_gui/
+yolo/
+
+# Other large directories
+bili-bili_-share/
+pyqtgraph/
+study/
+uv/
 
 # Cache
 .cache/
 .pytest_cache/
+
+# Large documentation files (consider using releases)
+*.pdf
+*.psd
+*.ai
+*.sketch
+
+# Large generated files
+chrome_devtools_mcp_page.png
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+
+# Development artifacts
+.coverage
+htmlcov/
+.tox/
+.nox/
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+
+# Package files
+*.egg
+*.egg-info
+dist/
+build/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/

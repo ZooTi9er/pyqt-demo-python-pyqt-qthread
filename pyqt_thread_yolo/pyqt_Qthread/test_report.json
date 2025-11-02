@@ -1,0 +1,152 @@
+{
+  "summary": {
+    "total_files": 15,
+    "syntax_passed": 14,
+    "import_passed": 0,
+    "execution_passed": 0,
+    "total_test_time": 0.0762789249420166,
+    "success_rate": 0.0
+  },
+  "detailed_results": [
+    {
+      "file_name": "EXP_01_Basic_Concept.py",
+      "syntax_check": true,
+      "import_check": false,
+      "execution_check": false,
+      "execution_time": 0.0,
+      "error_message": "导入错误: 导入错误: No module named 'PyQt5'",
+      "notes": ""
+    },
+    {
+      "file_name": "EXP_02_Standard_Worker.py",
+      "syntax_check": true,
+      "import_check": false,
+      "execution_check": false,
+      "execution_time": 0.0,
+      "error_message": "导入错误: 导入错误: No module named 'PyQt5'",
+      "notes": ""
+    },
+    {
+      "file_name": "EXP_03_Signal_Connections.py",
+      "syntax_check": true,
+      "import_check": false,
+      "execution_check": false,
+      "execution_time": 0.0,
+      "error_message": "导入错误: 导入错误: No module named 'PyQt5'",
+      "notes": ""
+    },
+    {
+      "file_name": "EXP_04_Lifecycle_Management.py",
+      "syntax_check": true,
+      "import_check": false,
+      "execution_check": false,
+      "execution_time": 0.0,
+      "error_message": "导入错误: 导入错误: No module named 'PyQt5'",
+      "notes": ""
+    },
+    {
+      "file_name": "EXP_05_Common_Mistakes.py",
+      "syntax_check": true,
+      "import_check": false,
+      "execution_check": false,
+      "execution_time": 0.0,
+      "error_message": "导入错误: 导入错误: No module named 'PyQt5'",
+      "notes": ""
+    },
+    {
+      "file_name": "EXP_06_Thread_Safety.py",
+      "syntax_check": true,
+      "import_check": false,
+      "execution_check": false,
+      "execution_time": 0.0,
+      "error_message": "导入错误: 导入错误: No module named 'PyQt5'",
+      "notes": ""
+    },
+    {
+      "file_name": "EXP_07_Debugging_Tools.py",
+      "syntax_check": true,
+      "import_check": false,
+      "execution_check": false,
+      "execution_time": 0.0,
+      "error_message": "导入错误: 导入错误: No module named 'psutil'",
+      "notes": ""
+    },
+    {
+      "file_name": "EXP_08_Performance_Optimization.py",
+      "syntax_check": false,
+      "import_check": false,
+      "execution_check": false,
+      "execution_time": 0.0,
+      "error_message": "语法错误: 语法错误: unmatched ')' (EXP_08_Performance_Optimization.py, line 962)",
+      "notes": ""
+    },
+    {
+      "file_name": "EXP_09_File_Processing.py",
+      "syntax_check": true,
+      "import_check": false,
+      "execution_check": false,
+      "execution_time": 0.0,
+      "error_message": "导入错误: 导入错误: No module named 'PyQt5'",
+      "notes": ""
+    },
+    {
+      "file_name": "EXP_10_Network_Download.py",
+      "syntax_check": true,
+      "import_check": false,
+      "execution_check": false,
+      "execution_time": 0.0,
+      "error_message": "导入错误: 导入错误: No module named 'PyQt5'",
+      "notes": ""
+    },
+    {
+      "file_name": "EXP_11_Concurrent_Executor.py",
+      "syntax_check": true,
+      "import_check": false,
+      "execution_check": false,
+      "execution_time": 0.0,
+      "error_message": "导入错误: 导入错误: No module named 'PyQt5'",
+      "notes": ""
+    },
+    {
+      "file_name": "EXP_12_Pattern_Comparison.py",
+      "syntax_check": true,
+      "import_check": false,
+      "execution_check": false,
+      "execution_time": 0.0,
+      "error_message": "导入错误: 导入错误: No module named 'psutil'",
+      "notes": ""
+    },
+    {
+      "file_name": "EXP_13_Real_Time_System.py",
+      "syntax_check": true,
+      "import_check": false,
+      "execution_check": false,
+      "execution_time": 0.0,
+      "error_message": "导入错误: 导入错误: No module named 'numpy'",
+      "notes": ""
+    },
+    {
+      "file_name": "EXP_14_Memory_Optimization.py",
+      "syntax_check": true,
+      "import_check": false,
+      "execution_check": false,
+      "execution_time": 0.0,
+      "error_message": "导入错误: 导入错误: No module named 'psutil'",
+      "notes": ""
+    },
+    {
+      "file_name": "EXP_15_Comprehensive_Project.py",
+      "syntax_check": true,
+      "import_check": false,
+      "execution_check": false,
+      "execution_time": 0.0,
+      "error_message": "导入错误: 导入错误: No module named 'psutil'",
+      "notes": ""
+    }
+  ],
+  "recommendations": [
+    "发现语法错误，请检查代码语法和Python版本兼容性",
+    "发现导入错误，请确保所有依赖模块已正确安装",
+    "发现执行错误，可能是环境配置或代码逻辑问题"
+  ]
+}
